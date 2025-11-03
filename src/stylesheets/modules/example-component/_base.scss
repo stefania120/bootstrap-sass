@@ -1,9 +1,9 @@
 @import 'example-component-default';
 
-@media (min-width: 768px) { 
+@include media-breakpoint-up(md) { 
 	@import 'example-component-md-up';
 }
 
-@media (max-width: 768px) { 
+@include media-breakpoint-down(md) { 
 	@import 'example-component-md-down';
 }
